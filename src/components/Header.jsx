@@ -6,10 +6,6 @@ function Header() {
     <div className='flex justify-between px-10 items-center bg-gray-300'>
         {/*logo*/}
         <img width="80px" className="rounded-[50%]" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyO6xbrRK-3aCkUGrfMKvBwMmWdW8uYNKd-g&s"></img>
-        {/**/}
-          <form>
-            <input type="text" width="500px" height placeholder="Search products..." className='bg-white'></input>
-        </form>
         <nav>
             <ul className='flex gap-10 text-3xl'>
                 <li>

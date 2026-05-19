@@ -21,9 +21,9 @@ function ProductsList() {
     const searchProduct = (e) => {
         e.preventDefault(); // Prevent form reload
         if (!searchTerm.trim()) return;
-        // Find product by title (case-insensitive)
+        // Find product by title (case-insensitive, partial match)
         const foundProduct = products.find(
-            (product) => product.title.toLowerCase() === searchTerm.trim().toLowerCase()
+            (product) => product.title.toLowerCase().includes(searchTerm.trim().toLowerCase())
         );
         if (foundProduct) {
             navigate(`/products/${foundProduct.id}`, { state: { products: foundProduct } });
